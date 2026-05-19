@@ -1,0 +1,31 @@
+// Heitor Afonso Vieira de Almeida
+// 1261947346
+
+public class Pet {
+    public String nome;
+    public String especie;
+    public String raca;
+    public int idade;
+    public double peso;
+
+    public void apresentar() {
+        System.out.println("Olá! Meu nome é " + nome + ", sou um " + especie + " da raça " + raca + ".");
+        System.out.println("Tenho " + idade + " anos e peso " + peso + " kg.");
+    }
+
+    public void aniversario() {
+        idade += 1;
+    }
+
+    public void avaliarPeso(double pesoIdeal) {
+        if (peso < pesoIdeal) {
+            System.out.println(nome + " está abaixo do peso ideal (" + pesoIdeal + " kg).");
+        }
+        if (peso == pesoIdeal) {
+            System.out.println(nome + " está no peso ideal (" + pesoIdeal + " kg).");
+        }
+        if (peso > pesoIdeal) {
+            System.out.println(nome + " está acima do peso ideal (" + pesoIdeal + " kg).");
+        }
+    }
+}
